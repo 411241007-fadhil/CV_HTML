@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Fadhil Irsyad</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+.header {
+    background: #3c4048;
+    color: white;
+    padding: 70px 20px 90px;
+    text-align: center;
+    position: relative;
+}
+
+/* FOTO */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    position: absolute;
+    left: 50%;
+    bottom: -60px;
+    transform: translateX(-50%);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: translateX(-50%) scale(1.08);
+}
+
+/* TEXT */
+.name {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.role {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 80px auto 30px;
+    background: white;
+    display: flex;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* LEFT */
+.left {
+    width: 35%;
+    background: #e5ded4;
+    padding: 30px 25px;
+}
+
+/* RIGHT */
+.right {
+    width: 65%;
+    padding: 30px;
+}
+
+/* SECTION */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 14px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+p {
+    font-size: 14px;
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* BUTTON */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+/* ICON FIX BIAR LURUS */
+.icon {
+    width: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon img {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+/* WARNA */
+.wa {
+    background: #25D366;
+    color: white;
+}
+
+.email {
+    background: #444;
+    color: white;
+}
+
+/* HOVER */
+.wa:hover {
+    background: #1ebe5d;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.email:hover {
+    background: #2f2f2f;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+/* CLICK */
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="name">Muhammad Fadhil Irsyad</div>
+    <div class="role">Mahasiswa Teknik Informatika</div>
+    <img src="foto.png" class="profile-img">
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+
+        <div class="section">
+            <h2>Contact</h2>
+
+            <p>📍 Griya Kenari Mas</p>
+
+            <!-- WHATSAPP -->
+            <a href="https://wa.me/6281213583441" class="btn wa">
+                <span class="icon">
+                    <img src="whatsapp.png">
+                </span>
+                Chat WhatsApp
+            </a>
+
+            <!-- EMAIL KE GMAIL -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fadhilirsyad76@gmail.com" target="_blank" class="btn email">
+                <span class="icon">
+                    <img src="gmail.png">
+                </span>
+                Kirim Email
+            </a>
+
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <p><strong>Teknik Informatika</strong></p>
+            <p>Universitas Dian Nusantara</p>
+            <p>2024 - Sekarang</p>
+        </div>
+
+        <div class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li>Komunikasi</li>
+                <li>Kerja sama tim</li>
+                <li>Manajemen waktu</li>
+                <li>Cepat belajar</li>
+                <li>Percaya diri</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <div class="section">
+            <h2>Summary</h2>
+            <p>
+                Mahasiswa aktif dan disiplin. Mampu bekerja dalam tim.
+                Mencari pekerjaan part-time untuk menambah pengalaman.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Work Experience</h2>
+
+            <p><strong>Performer Musik</strong> (2022 - 2024)</p>
+            <ul>
+                <li>Tampil di berbagai acara</li>
+                <li>Meningkatkan kepercayaan diri</li>
+            </ul>
+
+            <p><strong>Panitia 17 Agustus</strong> (2025)</p>
+            <ul>
+                <li>Membantu pelaksanaan acara</li>
+                <li>Koordinasi tim</li>
+            </ul>
+
+            <p><strong>Panitia Maulid Nabi</strong> (2025)</p>
+            <ul>
+                <li>Mengelola kegiatan sosial</li>
+            </ul>
+
+        </div>
+
+        <div class="section">
+            <h2>References</h2>
+            <p>Tersedia jika diminta</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
